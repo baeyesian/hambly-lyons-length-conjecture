@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "hambly-lyons-poisson-length"
+  description: >-
+    For every continuous bounded-variation path gamma in R^d and every path eta of
+    minimal length with the same signature, 1 + log(C_alpha)/alpha tends to the
+    length of eta as alpha tends to infinity, where C_alpha is the Poisson average
+    of b_k = k! times the norm of the k-th signature level in the norm of
+    Hambly-Lyons Definition 3.12 (A = End(R^(d+1))). This is the identity
+    Hambly and Lyons suggest after their Conjecture 3.14, proved in Lean 4 over
+    Mathlib for every such eta. Also proved: the limsup of b_k^(1/k) equals the
+    length of eta; conditionally on c_k = k! times the injective norm of the k-th
+    signature level being positive for all large k, c_k^(1/k) and b_k^(1/k) tend
+    to the length of eta (the k-th-root form, not proved unconditionally); if the
+    length of eta is 0, b_k^(1/k) tends to 0; the signature equals the iterated
+    Stieltjes integral over the ordered simplex; a straight segment is its own
+    shortest representative, so the hypothesis is satisfiable. Not formalized:
+    eventual positivity of c_k when the length is positive (Hambly-Lyons Theorem 4
+    with Boedihardjo-Geng 2019, Theorem 2), existence of
+    the minimizer for general gamma (Hambly-Lyons Corollary 1.6), and its
+    identification with the tree-reduced path.
+  license: "Apache-2.0"
+sources:
+  - title: "Uniqueness for the signature of a path of bounded variation and the reduced path group"
+    id: "https://doi.org/10.4007/annals.2010.171.109"
+    authors: ["Ben Hambly", "Terry Lyons"]
+    type: "article"
+    location: "Annals of Mathematics 171 (2010); Definition 3.12 (p. 140), Conjecture 3.14 and the following sentence (p. 143)"
+    relationship: "formalizes"
+classification:
+  msc: ["60L20", "46B28", "26A45"]

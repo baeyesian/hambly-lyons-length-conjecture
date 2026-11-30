@@ -1,0 +1,14 @@
+name = "hambly-lyons-poisson-length"
+version = "0.1.0"
+defaultTargets = ["HamblyLyonsPoissonLength"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.33.0"
+
+[[lean_lib]]
+name = "HamblyLyonsPoissonLength"
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, maxSynthPendingDepth = 3 }
+globs = ["HamblyLyonsPoissonLength", "HamblyLyonsPoissonLength.+"]
